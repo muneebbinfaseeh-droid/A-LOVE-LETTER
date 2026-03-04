@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>A cute love letter</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You 🤍</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(#fff5f7, #ffeef2);
+      font-family: 'Georgia', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .screen {
+      width: 100%;
+      max-width: 360px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+      animation: popUp 1s ease forwards;
+      position: relative;
+    }
+
+    h1 {
+      color: #ff6f91;
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #555;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .yes {
+      background: #ffb3c6;
+      color: white;
+    }
+
+    .no {
+      background: #e0e0e0;
+      color: #555;
+      position: absolute;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      font-size: 22px;
+      animation: floatHeart 4s infinite ease-in-out;
+    }
+
+    .music-btn {
+      margin-top: 15px;
+      background: #ffb3c6;
+      color: white;
+    }
+
+    /* Love scale */
+    .love-scale {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .universe {
+      font-size: 26px;
+      animation: rotateUniverse 6s linear infinite;
+    }
+
+    .big-heart {
+      position: relative;
+      font-size: 30px;
+      animation: pulseHeart 2.5s ease-in-out infinite;
+    }
+
+    .big-heart span {
+      position: absolute;
+      top: 42px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 11px;
+      color: #ff6f91;
+      width: 120px;
+      text-align: center;
+    }
+
+    /* Notebook */
+    .notebook {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      animation: diaryOpen 1.5s ease forwards;
+    }
+
+    .page {
+      background: #fffdf8;
+      width: 100%;
+      max-width: 300px;
+      padding: 20px 18px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      border-left: 5px solid #ffb3c6;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent,
+        transparent 22px,
+        #f3e6ea 23px
+      );
+    }
+
+    .page p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #444;
+      font-family: 'Comic Sans MS', 'Segoe Print', cursive;
+      white-space: pre-line;
+    }
+
+    /* Proposal */
+    .proposal {
+      margin-top: 30px;
+      text-align: center;
+      animation: proposalFade 1.5s ease forwards;
+    }
+
+    .proposal-text {
+      font-size: 18px;
+      color: #ff6f91;
+      margin-bottom: 15px;
+    }
+
+    .proposal-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .yes-btn {
+      background: #ffb3c6;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 22px;
+      font-size: 14px;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Final slide */
+    .final {
+      margin-top: 30px;
+      text-align: center;
+      animation: finalReveal 1.6s ease forwards;
+    }
+
+    .final h2 {
+      color: #ff6f91;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .final p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    /* Animations */
+    @keyframes popUp {
+      from { transform: scale(0.85); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes floatHeart {
+      0% { transform: translateY(0); opacity: 0.6; }
+      50% { transform: translateY(-14px); opacity: 1; }
+      100% { transform: translateY(0); opacity: 0.6; }
+    }
+
+    @keyframes rotateUniverse {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes pulseHeart {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes diaryOpen {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes proposalFade {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes finalReveal {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ASK SCREEN -->
+  <div class="screen" id="askScreen">
+    <div class="box" id="askBox">
+      <h1>Hey 🤍</h1>
+      <p>There’s a small letter here. Only open it if you want to.</p>
+      <p id="noText" style="color:#ff6f91;"></p>
+      <button class="yes" onclick="openLetter()">Yes</button>
+      <button class="no" id="noBtn" onclick="moveNo()">No</button>
+    </div>
+  </div>
+
+  <!-- LETTER SCREEN -->
+  <div class="screen hidden" id="letterScreen">
+    <div class="box">
+
+      <h1>hey!</h1>
+      <p>You know how much I love you.. 🥹</p>
+
+      <div class="love-scale">
+        <div class="universe">🌌</div>
+        <div class="big-heart">
+          🤍
+          <span>this much I love you</span>
+        </div>
+      </div>
+
+      <div class="notebook">
+        <div class="page">
+          <p>
+Mere shonaa i missed you soo much
+I'm really addicted to you..
+nowadays it becomes more difficult to live without you..
+I wanna marry you..
+with my whole heart I really love you so much..
+you're the best you make my life shine..
+you make me happy your existence makes me happy..
+I'm deeply in love with you zishh.. 💗✨
+          </p>
+        </div>
+      </div>
+
+      <div class="proposal" id="proposalBox">
+        <p class="proposal-text">will you marry me?</p>
+        <div class="proposal-buttons">
+          <button class="yes-btn" onclick="finalYes()">Yes</button>
+          <button class="yes-btn" onclick="finalYes()">Of course I will 🤍</button>
+        </div>
+      </div>
+
+      <div class="final hidden" id="finalSlide">
+        <h2>I knew it 😄💖</h2>
+        <p>thanks for loving me and staying with me 💋</p>
+      </div>
+
+      <button class="music-btn" onclick="playMusic()">Play soft music 🎵</button>
+
+    </div>
+  </div>
+
+  <div class="heart">🤍</div>
+
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/10/03/audio_2e9a0e6a7a.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    let noCount = 0;
+
+    function openLetter() {
+      document.getElementById("askScreen").classList.add("hidden");
+      document.getElementById("letterScreen").classList.remove("hidden");
+    }
+
+    function moveNo() {
+      const noBtn = document.getElementById("noBtn");
+      const noText = document.getElementById("noText");
+      const messages = [
+        "Hey… 😶",
+        "That’s rude",
+        "Still no?",
+        "How dare you say no 😤",
+        "Okay okay 🙄"
+      ];
+      if (noCount < messages.length) {
+        noText.innerText = messages[noCount];
+      }
+      noCount++;
+      const x = Math.random() * 180 - 90;
+      const y = Math.random() * 80 + 20;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+
+    function playMusic() {
+      document.getElementById("bgMusic").play();
+    }
+
+    function finalYes() {
+      document.getElementById("proposalBox").classList.add("hidden");
+      document.getElementById("finalSlide").classList.remove("hidden");
+    }
+  </script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
